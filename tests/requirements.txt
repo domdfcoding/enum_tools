@@ -1,6 +1,6 @@
 #beautifulsoup4<4.12.1,>=4.9.1
 coincidence>=0.2.0
-coverage>=5.1
+coverage<7.9,>=5.1
 coverage-pyver-pragma>=0.2.1
 defusedxml>=0.7.1
 domdf-python-tools>=2.0.1
@@ -8,8 +8,7 @@ html5lib>=1.1
 importlib-metadata>=3.6.0
 iniconfig!=1.1.0,>=1.0.1
 msgpack>=1.1.0; python_version >= "3.8"
-pygments<2.21
-pytest>=6.0.0
+pytest<9.1,>=6.0.0
 pytest-cov>=2.8.1
 pytest-randomly>=3.7.0
 pytest-regressions>=2.0.1
